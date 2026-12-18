@@ -18,8 +18,6 @@ These assignments demonstrate how data analytics and effective visualizations ca
 
 ## Assignments Overview
 
-Assignment: 
-
 Assignment 1	/ Data storytelling / Three-minute story and storyboard
 
 Assignment 2	/ Exploratory data analysis and visualization	/ Python, Pandas, Plotnine, and Jupyter Notebook
